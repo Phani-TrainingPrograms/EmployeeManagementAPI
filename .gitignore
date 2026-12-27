@@ -1,0 +1,22 @@
+# .gitignore excludes matching untracked files from normal Git staging. It does not automatically remove a file that was already committed.
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
